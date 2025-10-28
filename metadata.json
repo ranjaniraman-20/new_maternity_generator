@@ -1,0 +1,5 @@
+{
+  "name": "Maternity Photo Generator",
+  "description": "An application that generates beautiful, stylized maternity photos. Users can upload a photo of their face, choose from various styles, and customize virtual outfits and accessories to create their perfect maternity picture.",
+  "requestFramePermissions": []
+}
